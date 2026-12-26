@@ -1,3 +1,3 @@
-streamlit 
+streamlit
 google-genai
-streamlit-cookies-manager
+streamlit-cookies-manager-v2

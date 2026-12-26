@@ -329,7 +329,7 @@ if success:
 else:
     st.sidebar.error(f"تعذر تحميل المحادثات: {conversations}")
 
-st.title("YOMI AI v1.1")
+st.title("YOMI AI v1.0")
 
 st.markdown(
     "<p style='text-align:center; color:#bbb;'>"
