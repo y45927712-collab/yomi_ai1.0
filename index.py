@@ -579,7 +579,7 @@ do not actually have.
                     config=types.GenerateContentConfig(
                         system_instruction=system_instruction,
                         temperature=0.7,
-                        max_output_tokens=2048
+                        max_output_tokens=8192
                     )
                 )
 
@@ -632,7 +632,7 @@ do not actually have.
                                 config=types.GenerateContentConfig(
                                     system_instruction=system_instruction,
                                     temperature=0.2,
-                                    max_output_tokens=2048
+                                    max_output_tokens=8192
                                 )
                             )
                         )
