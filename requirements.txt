@@ -1,3 +1,4 @@
 streamlit
 google-genai
 streamlit-cookies-manager-v2
+supabase
